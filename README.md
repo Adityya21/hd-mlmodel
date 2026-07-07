@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CardioInsight — Heart Disease Prediction Web App
 
 A modern, AI-powered healthcare web application that predicts the 10-year risk of coronary heart disease (CHD). This project features a premium UI built with Tailwind CSS, integrated with a machine learning backend trained on the Framingham Heart Study dataset.
